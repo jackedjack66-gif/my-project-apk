@@ -18,7 +18,7 @@ jobs:
 
       - name: Jalankan Build APK
         run: |
-          cd MusicDJ
+          cd AlarmPintar
           if [ -f "./gradlew" ]; then
             chmod +x ./gradlew
             ./gradlew assembleDebug
@@ -30,4 +30,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: app-debug
-          path: MusicDJ/app/build/outputs/apk/debug/*.apk
+          path: AlarmPintar/app/build/outputs/apk/debug/*.apk
