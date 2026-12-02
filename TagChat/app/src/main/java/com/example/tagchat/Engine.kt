@@ -244,7 +244,6 @@ Aturan:
     }
 
     private fun tagFile(f: File, fields: Map<String, String>): List<String> {
-        TagOptionSingleton.getInstance().setAndroid(true)
         val af = AudioFileIO.read(f)
         val tag = af.tagOrCreateAndSetDefault
         val bad = mutableListOf<String>()
