@@ -30,4 +30,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: app-debug
-          path: AlarmPintar/app/build/outputs/apk/debug/*.apk
+          path: TagChat /app/build/outputs/apk/debug/*.apk
