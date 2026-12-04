@@ -18,7 +18,7 @@ jobs:
 
       - name: Jalankan Build APK
         run: |
-          cd AlarmPintar
+          cd NexChat
           if [ -f "./gradlew" ]; then
             chmod +x ./gradlew
             ./gradlew assembleDebug
@@ -30,4 +30,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: app-debug
-          path: AlarmPintar/app/build/outputs/apk/debug/*.apk
+          path: NexChat/app/build/outputs/apk/debug/*.apk
